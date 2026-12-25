@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiyar Achilov</title>
+<meta name="claude:search" content="Personal portfolio site of Tiyar Achilov, a senior data engineer who builds AI agents and data pipelines. Visitors read results, selected work, experience and skills, and find contact links. The opening picture shows records passing through bronze, silver and gold layers. Also known as a resume site or online CV.">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Hanken+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Subject: medallion lakehouse. Bronze, silver and gold fields; copper patina as the one accent. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1411);--ink:light-dark(#27170f,#f6ece4);--soft:light-dark(#69564b,#c3afa3);--rule:light-dark(#dccfc7,#4a3830);--pat:light-dark(#0b6664,#6fd0c6);--bronze:#a9602f;--silver:#c4cace;--gold:#f0bd3c;--dark:#27170f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:24px}
+p{margin:0;max-width:66ch}ul{margin:0;padding-left:1.1em}li{margin-bottom:8px;max-width:70ch}
+a{color:inherit;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid var(--pat);outline-offset:3px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px,calc((100vw - 1240px)/2))}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav.band{display:flex;flex-wrap:wrap;gap:0 24px;padding-block:14px 0;align-items:center}
+nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
+nav a:first-child{font-weight:600;margin-right:auto}
+.intro.band{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 56px;align-items:end;padding-block:clamp(32px,5vw,64px) clamp(8px,2vw,24px)}
+h1{font-size:clamp(38px,5.2vw,60px)}
+.intro p+p{margin-top:14px;color:var(--soft)}
+#lake{display:block;width:100%;height:clamp(300px,44vh,440px)}
+#lake text{font-family:"Familjen Grotesk",system-ui,sans-serif;font-weight:700}
+#lake .s{font:400 15px "Hanken Grotesk",system-ui,sans-serif}
+@media(max-width:760px){.intro.band{grid-template-columns:minmax(0,1fr)}nav.band{gap:0 15px}nav a:first-child{width:100%}}
+</style>
+<header>
+<nav class="band" aria-label="Sections"><a href="#top">Tiyar Achilov</a><a href="#results">Results</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="band intro" id="top">
+<h1>I build data platforms, and the AI agents that run them.</h1>
+<div><p>Senior data engineer in Brooklyn, New York, with more than 8 years on AWS, Azure, Snowflake and Databricks.</p><p>Now at CLARA Analytics, building multi-agent systems on Amazon Bedrock.</p></div>
+</div>
+<svg id="lake" role="img" aria-label="Records move through three rising layers: scattered in bronze, lined up in silver, complete and stacked in gold."></svg>
+</header>
+
+<style>
+#results{background:var(--dark);color:#fff}
+#results>p{color:#dccabf;margin-top:14px}
+dl{margin:40px 0 0}
+dl div{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr) minmax(0,1.2fr);gap:4px 24px;align-items:baseline;padding:18px 0;border-top:1px solid #5b4438}
+dt{font-size:19px}dd{margin:0}.was{color:#cdb6a8}.now{font:700 clamp(30px,4vw,46px)/1.05 "Familjen Grotesk",sans-serif;color:var(--gold)}
+@media(max-width:640px){dl div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="results">
+<h2>What the agents changed at CLARA Analytics</h2>
+<p>Agents do the repetitive work within set permissions. Engineers review and oversee.</p>
+<dl>
+<div><dt>Onboarding a tenant, per engineer</dt><dd class="was">Was 3–4 days</dd><dd class="now">1 day</dd></div>
+<div><dt>Validating one tenant’s data</dt><dd class="was">Was up to a full day</dd><dd class="now">Under 2 hours</dd></div>
+<div><dt>Resolving a pipeline incident</dt><dd class="was">Was hours</dd><dd class="now">Minutes</dd></div>
+<div><dt>Manual engineering work</dt><dd class="was">Cut by</dd><dd class="now">About 80%</dd></div>
+<div><dt>EMR compute, after Spark tuning</dt><dd class="was">Cut by</dd><dd class="now">About 25%</dd></div>
+</dl>
+</section>
+
+<style>
+.flow{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.flow li{margin:0;padding:20px 18px 24px;color:var(--dark);line-height:1.4}
+.flow b{display:block;font:700 20px/1.15 "Familjen Grotesk",sans-serif;margin-bottom:8px}
+.flow li:nth-child(1){background:#a9602f;color:#fff}.flow li:nth-child(2){background:#d3966c}.flow li:nth-child(3){background:#c4cace}.flow li:nth-child(4){background:#e3e6e8}.flow li:nth-child(5){background:#f0bd3c}
+.lead{margin-top:44px}.lead p{margin-top:10px}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:56px}
+.more article{border-top:2px solid var(--ink);padding-top:16px}.more p{margin-top:10px}.more .t{color:var(--pat);font-weight:600;font-size:15px}
+@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.more{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work">
+<h2>Selected work</h2>
+<div class="lead"><h3>Multi-agent ingestion workflow</h3>
+<p>Each agent does one job and hands off to the next. Nothing is promoted until the data quality agents have checked it.</p></div>
+<ol class="flow">
+<li><b>Validate</b>Check the tenant’s YAML config</li>
+<li><b>Generate</b>Write the Python and PySpark pipeline code</li>
+<li><b>Process</b>Run the source files through it</li>
+<li><b>Check</b>Data quality agents test the output</li>
+<li><b>Promote</b>Release the data for use downstream</li>
+</ol>
+<div class="more">
+<article><h3>Monitoring agents that fix pipelines</h3><p>Agents pick up CloudWatch and Slack alerts around the clock, run root-cause analysis, and apply fixes within the permissions they are given.</p><p class="t">Amazon Bedrock, CloudWatch, Slack</p></article>
+<article><h3>Lakehouse for 130 tenants</h3><p>An Apache Iceberg lakehouse on S3 Tables with bronze, silver and gold layers and several terabytes of history. About a third of tenants have moved to the agentic platform, and about 30 new ones have been onboarded.</p><p class="t">Iceberg, Glue, EMR, Airflow, Step Functions</p></article>
+<article><h3>Model scores back to the application</h3><p>Messages pass between the pipelines and Data Science models, and scores return to the application. Curated datasets feed triage and litigation models.</p><p class="t">Amazon SQS, SQL, PySpark</p></article>
+<article><h3>Azure lakehouse at Capgemini</h3><p>A Databricks lakehouse on Azure Data Lake Storage with medallion architecture, real-time PySpark streaming and Unity Catalog governance.</p><p class="t">Databricks, ADLS, Unity Catalog</p></article>
+</div>
+</section>
+
+<style>
+#experience{background:light-dark(#e3e6e8,#2c2320)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:14px 48px;padding-top:28px;margin-top:36px;border-top:2px solid var(--ink)}
+.job header p{margin-top:8px}.job .d{font-weight:600}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="experience">
+<h2>Experience</h2>
+<article class="job"><header><h3>CLARA Analytics</h3><p>Senior Data Engineer</p><p class="d">Apr 2025 – present</p><p>Full-time</p></header>
+<ul><li>Lead the AWS pipelines across S3, Glue, EMR, Lambda, Athena and Redshift.</li>
+<li>Built canonical and analytical data models, with SQL and PySpark validation and reconciliation frameworks.</li>
+<li>Tuned PySpark ETL with partitioning, caching and broadcast joins, and deduplicated millions of records.</li>
+<li>Moved repositories from Bitbucket to GitLab with Terraform-based CI/CD, and retired unused Lambdas, Glue jobs and schedules.</li>
+<li>Mentor 4 engineers through guidance, code reviews and merge request approvals.</li></ul></article>
+<article class="job"><header><h3>Capgemini</h3><p>Senior Data Engineer</p><p class="d">Sep 2022 – Apr 2025</p><p>Contract, New York (remote)</p></header>
+<ul><li>Built Data Factory pipelines into Synapse, Azure SQL and Blob Storage from sources including Salesforce, JDE, MySQL and Azure Kusto, plus Microsoft Fabric pipelines and Spark notebooks.</li>
+<li>Delivered AWS ETL with Glue, Lambda, Redshift and Athena, and administered Oracle on RDS.</li>
+<li>Designed Snowflake schemas with clustering, access management and row-level security, and standardized raw data with dbt.</li>
+<li>Turned stakeholder requirements into Erwin data models, data marts and a long-term warehouse roadmap.</li>
+<li>Ran CI/CD with Azure DevOps and Terraform, and planned the move of on-prem SSIS workloads to Azure.</li>
+<li>Built Power BI reports and scorecards, and supported pipelines and dashboards in production.</li></ul></article>
+<article class="job"><header><h3>Spotify</h3><p>Big Data Analytics Engineer</p><p class="d">Jul 2020 – Sep 2022</p><p>Contract, New York (hybrid)</p></header>
+<ul><li>Built batch and near real-time pipelines in Scala and PySpark on Databricks, streaming through Kafka and Azure Event Hubs.</li>
+<li>Designed data models in Snowflake and Synapse, and loaded Snowflake with SnowSQL and Snowpipe.</li>
+<li>Delivered Glue ETL from S3 into Redshift with Python validation, and Lambda alerting for production support.</li>
+<li>Built BigQuery models behind Looker and Tableau dashboards for sales and marketing.</li>
+<li>Built real-time Power BI KPI dashboards from Kafka streams, with advanced DAX and row-level security.</li>
+<li>Automated infrastructure with Terraform, and led code reviews with onshore and offshore teams.</li></ul></article>
+<article class="job"><header><h3>Silverstein Properties</h3><p>ADF, SSIS &amp; Power BI Engineer</p><p class="d">Jun 2017 – Jul 2020</p><p>Contract, New York (on-site)</p></header>
+<ul><li>Worked across the full data warehouse lifecycle, from requirements through maintenance.</li>
+<li>Migrated SQL Server to Azure SQL, and built Data Factory pipelines into Azure Data Lake and Azure SQL Data Warehouse.</li>
+<li>Developed advanced T-SQL and complex SSIS packages over flat file, Excel, CSV, Oracle and MS Access sources.</li>
+<li>Managed Azure platform services and CI/CD, with Azure Monitor and Log Analytics dashboards.</li>
+<li>Delivered interactive Power BI and SSRS reports.</li></ul></article>
+<article class="job"><header><h3>Education</h3></header><div><p><b>MBA, Delhi Technological University</b></p><p>2012 – 2016</p></div></article>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:32px 56px;margin-top:40px}
+.sk h3{font-size:20px;margin-bottom:6px}
+#contact{background:var(--gold);color:var(--dark)}
+#contact .big{font:700 clamp(21px,4.6vw,46px)/1.15 "Familjen Grotesk",sans-serif;margin:24px 0;max-width:none;overflow-wrap:anywhere}
+.act{display:flex;flex-wrap:wrap;gap:12px}
+.act a,button{font:600 16px/1 "Hanken Grotesk",sans-serif;min-height:48px;padding:0 22px;border:2px solid var(--dark);background:none;color:var(--dark);display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+button{background:var(--dark);color:#fff}#contact :focus-visible{outline-color:var(--dark)}
+</style>
+<section class="band" id="skills"><h2>Skills</h2>
+<div class="sk">
+<div><h3>AI and agents</h3><p>Amazon Bedrock, multi-agent systems, agent-driven data quality checks, root-cause analysis, self-healing pipelines with a human in the loop</p></div>
+<div><h3>Languages</h3><p>Python, SQL, PySpark, Scala, T-SQL</p></div>
+<div><h3>AWS</h3><p>S3, Glue, EMR, Lambda, SQS, Step Functions, Athena, Redshift, RDS, CloudWatch</p></div>
+<div><h3>Azure</h3><p>Data Factory, Databricks, Synapse, Data Lake Storage, Azure SQL, Functions, Event Hubs, Microsoft Fabric</p></div>
+<div><h3>Data platforms</h3><p>Snowflake, Databricks, Apache Iceberg, BigQuery, SQL Server, PostgreSQL, MySQL, Oracle</p></div>
+<div><h3>Orchestration and transformation</h3><p>Apache Airflow, dbt, Apache Kafka, SSIS</p></div>
+<div><h3>DevOps</h3><p>Terraform, GitLab CI/CD, Azure DevOps</p></div>
+<div><h3>BI and reporting</h3><p>Power BI (DAX), Tableau, Looker, SSRS, SSAS</p></div>
+<div><h3>Modeling and governance</h3><p>Canonical and analytical data models, medallion architecture, Erwin, Unity Catalog, row-level security</p></div>
+</div></section>
+
+<footer class="band" id="contact"><h2>Get in touch</h2>
+<p class="big"><a href="mailto:yhtiyar2222@gmail.com">yhtiyar2222@gmail.com</a></p>
+<div class="act"><button id="copy" type="button" aria-live="polite">Copy email</button><a href="https://www.linkedin.com/in/tiyar-achilov-4a132833b/">LinkedIn profile</a></div>
+</footer>
+
+<script>{
+const s=document.getElementById('lake');
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight,c=W/3;if(!W)return;
+  let q=7;const rnd=()=>(q=q*16807%2147483647)/2147483647;
+  const L=[['Bronze','Raw files','#a9602f','#8a4a20','#fff',.34],['Silver','Validated','#c4cace','#a3abb1','#27170f',.18],['Gold','Ready to use','#f0bd3c','#d49a1c','#27170f',.02]];
+  const g=W<600?15:24,z=g*.66;let o='';
+  L.forEach(([n,d,f,k,t,y],i)=>{
+    const x=i*c,top=H*y,pad=Math.max(16,i?c*.08:W*.05),y0=top+(W<600?82:100);
+    o+=`<rect x="${x}" y="${top}" width="${c+1}" height="${H}" fill="${f}"/><rect x="${x}" y="${top}" width="${c+1}" height="10" fill="#fff" opacity=".28"/>`;
+    if(i<2)o+=`<rect x="${x+c-12}" y="${top}" width="12" height="${H}" fill="${k}" opacity=".55"/>`;
+    o+=`<text x="${x+pad}" y="${top+46}" font-size="${W<600?22:32}" fill="${t}">${n}</text><text class="s" x="${x+pad}" y="${top+(W<600?67:72)}" fill="${t}">${d}</text>`;
+    const cols=Math.floor((c-pad-24)/g),rows=Math.ceil((H-y0)/g);
+    for(let r=0;r<rows;r++)for(let j=0;j<cols;j++){
+      const a=rnd(),b=rnd(),e=rnd();
+      let X=x+pad+j*g,Y=y0+r*g,w=z,rot=0,col,op=1;
+      if(i==0){if(a<.42)continue;X+=(b-.5)*g*.9;Y+=(e-.5)*g*.9;rot=(b-.5)*150;w=z*(.6+e*.7);col=a>.85?'#f0bd3c':a>.7?'#5d2f12':'#e2ab84'}
+      else if(i==1){if(a<.1){o+=`<rect x="${X+1}" y="${Y+1}" width="${w-2}" height="${w-2}" fill="none" stroke="#0b6664" stroke-width="2"/>`;continue}col=a>.85?'#7d868d':'#f4f6f7'}
+      else{w=g-2;col=(j+r)%5==0?'#fff1c2':'#fbd976'}
+      o+=`<rect x="${X}" y="${Y}" width="${w}" height="${w}" fill="${col}" transform="rotate(${rot} ${X+w/2} ${Y+w/2})"/>`;
+    }
+  });
+  s.innerHTML=o};
+const ro=new ResizeObserver(draw);ro.observe(s);
+const b=document.getElementById('copy');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('yhtiyar2222@gmail.com');b.textContent='Email copied'}catch{b.textContent='Select the address above to copy'}setTimeout(()=>b.textContent='Copy email',2500)});
+}</script>
+</body></html>
